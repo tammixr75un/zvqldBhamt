@@ -1,0 +1,8 @@
+```python
+import random
+
+tasks = ["Do homework", "Go for a run", "Buy groceries", "Call Mom", "Clean the house"]
+random_task = random.choice(tasks)
+
+print("Your randomly selected task is: " + random_task)
+```
